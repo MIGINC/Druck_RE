@@ -1,0 +1,174 @@
+{
+  "t5-kl15-aktiv": {
+    "title": "3AA F for PQ25 (T5): Kl 15 from 0x570 so pressures are saved, plus the cluster \"Aktiv\" row",
+    "part": "3AA 907 273 F, SW 0011",
+    "status": "car (T5, PQ25)",
+    "suffix": "T5_KL15_AKTIV",
+    "doc": "docs/t5-kl15-aktiv.md",
+    "flash_id": "FL_3AA9072730011",
+    "blocks": {
+      "DB_50DATA": {
+        "in": "6010f9e2a3f7c1a7ae782ae59d58d0cfb6d859b03453357ceb5e59ba2a7cb223",
+        "out": "1c0aefddbf3ca9b12c66f397c38c91587e19b3c23f4f6588ba836eb4bab1e69d",
+        "ips": "recipes/t5-kl15-aktiv/DB_50DATA.ips"
+      },
+      "DB_51DATA": {
+        "in": "457b7eaf508aa8c0e501f8773835a247a0613e1176e5b476827dae5a4debfec3",
+        "out": "6a34d1e433de9dd3a07d64816f49cd7a6ab8a44075468aa6b4b9e3e14cdb96d8",
+        "ips": "recipes/t5-kl15-aktiv/DB_51DATA.ips"
+      }
+    }
+  },
+  "aktiv-3aa-h": {
+    "title": "3AA H: show the cluster \"Aktiv\" (TPMS on/off) row on PQ clusters",
+    "part": "3AA 907 273 H, SW 0012",
+    "status": "car (PQ)",
+    "suffix": "AKTIV",
+    "doc": "docs/aktiv-3aa-h.md",
+    "flash_id": "FL_3AA9072730012",
+    "blocks": {
+      "DB_50DATA": {
+        "in": "9b09eaa7e0662c56306c44c02875e46bd5af9025ded99c7fdec83241b700b5db",
+        "out": "0078dc8bbec34e308f43ec1f11893657ce181b07ef400c91a14d998d0801a614",
+        "ips": "recipes/aktiv-3aa-h/DB_50DATA.ips"
+      }
+    }
+  },
+  "amarok-pq": {
+    "title": "2H6 (Amarok) app for MQB 5Q0907275B sensors on PQ cars: no C114CF0 without a cluster Ack, Aktiv/store row",
+    "part": "2H6 907 273, SW 0003 (on a 5Q0 907 273 module)",
+    "status": "car (PQ)",
+    "suffix": "PQ",
+    "doc": "docs/amarok-pq.md",
+    "flash_id": "FL_2H69072730003",
+    "blocks": {
+      "DB_50DATA": {
+        "in": "c3414b4c831238344b30e83793637ca0b5b5383f1ee18f5fe19ac8f8b6dead1a",
+        "out": "be9393d8b0a949de787a6b5b68beb5eec80f868d208422b8dd484738f3c2dfad",
+        "ips": "recipes/amarok-pq/DB_50DATA.ips"
+      }
+    }
+  },
+  "t5-kl15-aktiv-temp": {
+    "title": "t5-kl15-aktiv plus tyre temperatures (BAP FCT 0x12) announced to the cluster",
+    "part": "3AA 907 273 F, SW 0011",
+    "status": "base in a T5; temperatures in the emulator only",
+    "suffix": "T5_KL15_AKTIV_TEMP",
+    "doc": "docs/temp.md",
+    "flash_id": "FL_3AA9072730011",
+    "blocks": {
+      "DB_50DATA": {
+        "in": "6010f9e2a3f7c1a7ae782ae59d58d0cfb6d859b03453357ceb5e59ba2a7cb223",
+        "out": "75ea35d42f11749846d483f5f668f22021f41b532fb5b874eb3213f100922144",
+        "ips": "recipes/t5-kl15-aktiv-temp/DB_50DATA.ips"
+      },
+      "DB_51DATA": {
+        "in": "457b7eaf508aa8c0e501f8773835a247a0613e1176e5b476827dae5a4debfec3",
+        "out": "1cbc3e04453e32839844c41be3836f5835b3b3c79975f9a721b0c74b12b4baa1",
+        "ips": "recipes/t5-kl15-aktiv-temp/DB_51DATA.ips"
+      }
+    }
+  },
+  "aktiv-3aa-h-temp": {
+    "title": "aktiv-3aa-h plus tyre temperatures (BAP FCT 0x12) announced to the cluster",
+    "part": "3AA 907 273 H, SW 0012",
+    "status": "base in a car; temperatures in the emulator only",
+    "suffix": "AKTIV_TEMP",
+    "doc": "docs/temp.md",
+    "flash_id": "FL_3AA9072730012",
+    "blocks": {
+      "DB_50DATA": {
+        "in": "9b09eaa7e0662c56306c44c02875e46bd5af9025ded99c7fdec83241b700b5db",
+        "out": "d11373a0f2ce3c5a299b18fb463f9246c4e19dc6544cc191950623cf13e34ad7",
+        "ips": "recipes/aktiv-3aa-h-temp/DB_50DATA.ips"
+      },
+      "DB_51DATA": {
+        "in": "6d511c154e8440cb94a66383e0e72f6f508e52361903a77f6fa87200e61dbc02",
+        "out": "c99ee5c76c1d3626515157707cc1fc253bcd59770390d766d43dd78dbfaefe69",
+        "ips": "recipes/aktiv-3aa-h-temp/DB_51DATA.ips"
+      }
+    }
+  },
+  "amarok-pq-temp": {
+    "title": "amarok-pq plus tyre temperatures (BAP FCT 0x12) announced to the cluster",
+    "part": "2H6 907 273, SW 0003 (on a 5Q0 907 273 module)",
+    "status": "base in a car; temperatures in the emulator only",
+    "suffix": "PQ_TEMP",
+    "doc": "docs/temp.md",
+    "flash_id": "FL_2H69072730003",
+    "blocks": {
+      "DB_50DATA": {
+        "in": "c3414b4c831238344b30e83793637ca0b5b5383f1ee18f5fe19ac8f8b6dead1a",
+        "out": "7215df3308caec19128ef4a65e0cc0628365a5b2ed31453e814d113cede85e20",
+        "ips": "recipes/amarok-pq-temp/DB_50DATA.ips"
+      },
+      "DB_51DATA": {
+        "in": "8e58163f094ad02581a9771477cbb69f50f76538c890ceae73f88c7efa5777a7",
+        "out": "14c4652e01cad13b1db46e17067f0da06f376f4de1b98ff8a0936ff278c9b7e3",
+        "ips": "recipes/amarok-pq-temp/DB_51DATA.ips"
+      }
+    }
+  },
+  "5q0-temp": {
+    "title": "5Q0 (MQB) app: announce tyre temperatures (BAP FCT 0x12) so the MQB cluster shows them",
+    "part": "5Q0 907 273 B, SW 0011",
+    "status": "static check only",
+    "suffix": "TEMP",
+    "doc": "docs/temp.md",
+    "flash_id": "FL_5Q09072730011",
+    "blocks": {
+      "DB_50DATA": {
+        "in": "5a4b2dea81c1d8076dee4e4eebec9e71b78a93c0df78a52278a84a84356c825d",
+        "out": "95cbec145aaa9d273e9da4f043c00dd3b4931ce881335b5838176e29fea22f5e",
+        "ips": "recipes/5q0-temp/DB_50DATA.ips"
+      },
+      "DB_51DATA": {
+        "in": "96cdffb67600b2da0696cf97d70af187a3e9ab3f0738fd03c2e16c9fae886d48",
+        "out": "a41e3c432d3d338d143e4aedc1f5ede1bdffdab1a463ac010bc362251defc738",
+        "ips": "recipes/5q0-temp/DB_51DATA.ips"
+      }
+    }
+  },
+  "amarok-pq-temp-mib2": {
+    "title": "amarok-pq-temp plus an MIB2 head unit as a second BAP client on 0x67A (upcoming mod)",
+    "part": "2H6 907 273, SW 0003 (on a 5Q0 907 273 module)",
+    "status": "NOT TESTED: emulator only, for an upcoming MIB2 mod",
+    "suffix": "PQ_TEMP_MIB2",
+    "doc": "docs/mib2.md",
+    "untested": true,
+    "flash_id": "FL_2H69072730003",
+    "blocks": {
+      "DB_50DATA": {
+        "in": "c3414b4c831238344b30e83793637ca0b5b5383f1ee18f5fe19ac8f8b6dead1a",
+        "out": "3f1ac3428a432a025c2f682fc947160db785d03c4744369d47fcfbfa17cd0c08",
+        "ips": "recipes/amarok-pq-temp-mib2/DB_50DATA.ips"
+      },
+      "DB_51DATA": {
+        "in": "8e58163f094ad02581a9771477cbb69f50f76538c890ceae73f88c7efa5777a7",
+        "out": "a046791e275d20610df54e65bbdbbc57d440a6216404ff62c06c1d95f86349f6",
+        "ips": "recipes/amarok-pq-temp-mib2/DB_51DATA.ips"
+      }
+    }
+  },
+  "t5-kl15-aktiv-temp-mib2": {
+    "title": "t5-kl15-aktiv-temp plus an MIB2 head unit as a second BAP client on 0x67A (upcoming mod)",
+    "part": "3AA 907 273 F, SW 0011",
+    "status": "NOT TESTED: emulator only, for an upcoming MIB2 mod",
+    "suffix": "T5_KL15_AKTIV_TEMP_MIB2",
+    "doc": "docs/mib2.md",
+    "untested": true,
+    "flash_id": "FL_3AA9072730011",
+    "blocks": {
+      "DB_50DATA": {
+        "in": "6010f9e2a3f7c1a7ae782ae59d58d0cfb6d859b03453357ceb5e59ba2a7cb223",
+        "out": "dd8f83ab7d67fecdf2077a6aa03f1e37009e00ed0f3636d62c11dbc01358b0fc",
+        "ips": "recipes/t5-kl15-aktiv-temp-mib2/DB_50DATA.ips"
+      },
+      "DB_51DATA": {
+        "in": "457b7eaf508aa8c0e501f8773835a247a0613e1176e5b476827dae5a4debfec3",
+        "out": "f6221b14043c289dad560d99f2f9eabe32ad867872270be5f61e9d1173b5978b",
+        "ips": "recipes/t5-kl15-aktiv-temp-mib2/DB_51DATA.ips"
+      }
+    }
+  }
+}
